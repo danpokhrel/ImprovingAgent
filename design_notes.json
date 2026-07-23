@@ -23,6 +23,10 @@
     {
       "timestamp": "2026-07-23T01:47:02.285Z",
       "lesson": "gallery/gilded-sentinel/007.png shows experimental add_chest_gem (teal diamond, default dy=55) gives strong complementary contrast vs gold — reads as an amulet. But default dy=55 lands at the body's lower rim between the accent circles, not the chest; use dy≈30 (just below mouth) and size≈20 for presence."
+    },
+    {
+      "timestamp": "2026-07-23T01:48:06.975Z",
+      "lesson": "EXPERIMENT (iter 8, violated: body shape A->C). gallery/gilded-sentinel/008.png shows all canonical placements are body-A-specific: gem dy=30 collides with the mouth (mouth offset differs on tall oval), halo dy=-150 clips the taller crown. Surprise finding: body C's tall-oval silhouette reads as a ROBED STATUE — arguably more guardian-like than A; arms B flare like sleeves. If C is ever adopted, retune halo dy≈-175, gem dy≈65+. Kept A as canonical; C filed as viable alternate."
     }
   ]
 }
