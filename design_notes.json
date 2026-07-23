@@ -1,36 +1,24 @@
 {
   "gilded-sentinel": [
     {
-      "timestamp": "2026-07-23T01:43:11.976Z",
+      "timestamp": "2026-07-23T01:49:56.201Z",
       "lesson": "FACE (canonical): closed_feminine eyes + closed_happy mouth on yellow body A = serene/meditative, the brief's register (002.png). Failures: mouthG + human eyes reads startled — mouthG is an open oval with tongue, not 'small closed' (001.png); angry_red eyes render googly not browed, turning the face deranged against the serene mouth (004.png, iter-4 experiment) — no usable stern open eye exists in the pack; serenity is load-bearing."
     },
     {
-      "timestamp": "2026-07-23T01:43:11.976Z",
-      "lesson": "BODY/LIMBS (canonical): yellow body A + legs C (short crouching = planted silhouette) + arms B at scaleX 1.2 (read cleanly at sides). Failures: legs A are long/goofy with oversized feet; arms E hide almost fully behind body A at default scale (001.png, 002.png)."
+      "timestamp": "2026-07-23T01:49:56.201Z",
+      "lesson": "BODY/LIMBS (canonical): yellow body A + legs C (short crouching = planted silhouette) + arms B at scaleX 1.2, both tinted #f0a830 -> effective #f07901 (luminance -48 vs body) reads as amber greaves/bracers and rhymes with body A's built-in orange accent circles (006.png). Failures: legs A long/goofy, arms E hidden behind body A at default scale (001.png, 002.png). Light base + tint is predictable (yellow x amber = amber, no mud)."
     },
     {
-      "timestamp": "2026-07-23T01:43:11.976Z",
-      "lesson": "CREST (canonical): antennas always read as insect feelers, not ornament — unsalvageable by recoloring (002.png). Experimental add_halo (procedural ring, depth -1) solves it: sacred iconography instantly (003.png). Placement: default dy=-170 floats detached; dy=-150 kisses the head top (003.png vs 004.png)."
+      "timestamp": "2026-07-23T01:49:56.201Z",
+      "lesson": "CREST (canonical): antennas always read as insect feelers — unsalvageable by recoloring (002.png). Experimental add_halo (procedural ring, depth -1) solves it: sacred iconography instantly (003.png). Placement: default dy=-170 floats detached; dy=-150 kisses the head top of body A (003.png vs 004.png)."
     },
     {
-      "timestamp": "2026-07-23T01:43:11.976Z",
-      "lesson": "CANONICAL BASELINE after iter 5: yellow body A, closed_feminine x2, closed_happy, arms B scaleX 1.2, legs C, add_halo dy=-150 (all else default). Evidence: 002.png (face/limbs), 004.png (halo placement)."
+      "timestamp": "2026-07-23T01:49:56.201Z",
+      "lesson": "GEM: add_chest_gem teal diamond reads as an amulet, strong complementary contrast vs gold (007.png). Geometry on body A: mouth center ≈ CENTER_Y+30, so gem dy=30 splits the mouth (009.png); default dy=55 lands at the lower rim between accent circles (007.png); free chest band is only ~30px. Fix: mouth dy=-12 + gem dy=45-50 size≈16-20 (or size≤12 at dy=55)."
     },
     {
-      "timestamp": "2026-07-23T01:44:56.969Z",
-      "lesson": "gallery/gilded-sentinel/006.png shows yellow limbs tinted #f0a830 (effective #f07901, luminance 138, -48 vs body's 186) read as amber greaves/bracers against the bright gold body — creates a jewel-tone hierarchy AND rhymes with body A's built-in darker orange accent circles. Adopted into baseline. Light base + tint behaved predictably (yellow x amber = amber, no mud)."
-    },
-    {
-      "timestamp": "2026-07-23T01:47:02.285Z",
-      "lesson": "gallery/gilded-sentinel/007.png shows experimental add_chest_gem (teal diamond, default dy=55) gives strong complementary contrast vs gold — reads as an amulet. But default dy=55 lands at the body's lower rim between the accent circles, not the chest; use dy≈30 (just below mouth) and size≈20 for presence."
-    },
-    {
-      "timestamp": "2026-07-23T01:48:06.975Z",
-      "lesson": "EXPERIMENT (iter 8, violated: body shape A->C). gallery/gilded-sentinel/008.png shows all canonical placements are body-A-specific: gem dy=30 collides with the mouth (mouth offset differs on tall oval), halo dy=-150 clips the taller crown. Surprise finding: body C's tall-oval silhouette reads as a ROBED STATUE — arguably more guardian-like than A; arms B flare like sleeves. If C is ever adopted, retune halo dy≈-175, gem dy≈65+. Kept A as canonical; C filed as viable alternate."
-    },
-    {
-      "timestamp": "2026-07-23T01:49:09.800Z",
-      "lesson": "gallery/gilded-sentinel/009.png shows the mouth's vertical center on body A is ≈ CENTER_Y+30 — gem dy=30 lands exactly on it (gem at depth 1 splits the mouth). The free chest band between mouth bottom (≈y345) and body rim (≈y375) is only ~30px. Fix: raise mouth dy=-12 AND place gem at dy=45-50, or shrink gem to size≤12 at dy=55."
+      "timestamp": "2026-07-23T01:49:56.201Z",
+      "lesson": "BASELINE (iter 10): yellow body A, closed_feminine x2, closed_happy (mouth dy=-12 when gem present), arms B scaleX 1.2 tint #f0a830, legs C tint #f0a830, add_halo dy=-150, add_chest_gem teal dy=45-50. Evidence: 002/004/006. Iter-8 experiment: body C (tall oval) breaks all A-tuned placements but reads as a robed-statue alternate silhouette — retune halo dy≈-175, gem dy≈65+ if ever adopted (008.png)."
     }
   ]
 }
