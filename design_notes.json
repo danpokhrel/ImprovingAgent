@@ -27,6 +27,10 @@
     {
       "timestamp": "2026-07-23T01:48:06.975Z",
       "lesson": "EXPERIMENT (iter 8, violated: body shape A->C). gallery/gilded-sentinel/008.png shows all canonical placements are body-A-specific: gem dy=30 collides with the mouth (mouth offset differs on tall oval), halo dy=-150 clips the taller crown. Surprise finding: body C's tall-oval silhouette reads as a ROBED STATUE — arguably more guardian-like than A; arms B flare like sleeves. If C is ever adopted, retune halo dy≈-175, gem dy≈65+. Kept A as canonical; C filed as viable alternate."
+    },
+    {
+      "timestamp": "2026-07-23T01:49:09.800Z",
+      "lesson": "gallery/gilded-sentinel/009.png shows the mouth's vertical center on body A is ≈ CENTER_Y+30 — gem dy=30 lands exactly on it (gem at depth 1 splits the mouth). The free chest band between mouth bottom (≈y345) and body rim (≈y375) is only ~30px. Fix: raise mouth dy=-12 AND place gem at dy=45-50, or shrink gem to size≤12 at dy=55."
     }
   ]
 }
