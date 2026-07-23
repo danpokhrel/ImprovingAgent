@@ -1,0 +1,115 @@
+{
+  "screenshot": "001.png",
+  "series": "gilded-sentinel",
+  "timestamp": "2026-07-23T01:37:27.461Z",
+  "monster": {
+    "body": {
+      "texture": "body_yellowA",
+      "x": 400,
+      "y": 300,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "tint": null,
+      "flipX": false
+    },
+    "arms": [
+      {
+        "texture": "arm_yellowE",
+        "x": 310,
+        "y": 310,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": true
+      },
+      {
+        "texture": "arm_yellowE",
+        "x": 490,
+        "y": 310,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "legs": [
+      {
+        "texture": "leg_yellowA",
+        "x": 355,
+        "y": 400,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": true
+      },
+      {
+        "texture": "leg_yellowA",
+        "x": 445,
+        "y": 400,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "eyes": [
+      {
+        "texture": "eye_human",
+        "x": 380,
+        "y": 270,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      },
+      {
+        "texture": "eye_human",
+        "x": 420,
+        "y": 270,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "mouth": {
+      "texture": "mouthG",
+      "x": 400,
+      "y": 330,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "tint": null,
+      "flipX": false
+    },
+    "antennas": [
+      {
+        "texture": "detail_yellow_antenna_large",
+        "x": 375,
+        "y": 205,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": true
+      },
+      {
+        "texture": "detail_yellow_antenna_large",
+        "x": 425,
+        "y": 205,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ]
+  }
+}

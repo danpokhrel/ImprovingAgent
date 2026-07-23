@@ -1,0 +1,12 @@
+{
+  "gilded-sentinel": [
+    {
+      "timestamp": "2026-07-23T01:37:48.548Z",
+      "lesson": "gallery/gilded-sentinel/001.png shows mouth shape G renders as a wide open black oval with visible tongue — reads alarmed, NOT 'small closed rounded' as documented. Pairing it with wide 'human' eyes produces a startled expression that destroys a solemn-guardian brief. For composure, avoid mouthG + human eyes."
+    },
+    {
+      "timestamp": "2026-07-23T01:37:48.550Z",
+      "lesson": "gallery/gilded-sentinel/001.png shows leg shape A (straight, flat foot) renders long and goofy with oversized feet on a shape-A body, undermining a 'planted sentinel' silhouette; and arm pose E is almost fully hidden behind the shape-A body at default scale — limbs need scale/offset help to read."
+    }
+  ]
+}
