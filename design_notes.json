@@ -15,6 +15,10 @@
     {
       "timestamp": "2026-07-23T01:38:47.878Z",
       "lesson": "gallery/gilded-sentinel/002.png shows large yellow antennas read as insect feelers, not an ornamental crest — they curve outward with ball tips like a bug. The crest problem needs a different approach (angle, size, or procedural ornament), not just recoloring."
+    },
+    {
+      "timestamp": "2026-07-23T01:41:27.315Z",
+      "lesson": "gallery/gilded-sentinel/003.png shows experimental add_halo (default dy=-170, r=70) solves the crest problem — reads instantly as sacred-guardian iconography where antennas failed (002.png bug-feelers). But default dy=-170 floats the ring ~25px above the head, visibly detached; lower to dy≈-150 so the ring kisses the head top."
     }
   ]
 }

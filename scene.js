@@ -61,7 +61,31 @@ class MonsterScene extends Phaser.Scene {
         // NOT as new switch cases in executeCommand. Every entry MUST have
         // all three fields: description, params, handler.
         // See AGENTS.md "Rules of Engagement" for the full convention.
-        this.experimental = {};
+        this.experimental = {
+            add_halo: {
+                description: 'Draw a procedural halo ring (Phaser Graphics stroke circle) floating above/behind the head. ' +
+                             'Rendered at depth -1 so it sits BEHIND the body. Replaces any prior halo. ' +
+                             'Requires a body to exist first (position is relative to canvas center, not body bounds). ' +
+                             'Limitation: ring only — no filled disc, no ellipse; ellipse is faked via scaleY.',
+                params: '{ color?: "#ffd54a", radius?: 70, lineWidth?: 8, alpha?: 0.9, dx?: 0, dy?: -170, scaleY?: 1 }',
+                handler: (p) => {
+                    if (!this.monster.body) return 'Error: no body exists yet. Call create_body first.';
+                    if (this.monster.halo) this.monster.halo.forEach(g => g && g.destroy && g.destroy());
+                    const color = parseInt((p.color || '#ffd54a').replace('#', ''), 16);
+                    const radius = p.radius !== undefined ? p.radius : 70;
+                    const lineWidth = p.lineWidth !== undefined ? p.lineWidth : 8;
+                    const alpha = p.alpha !== undefined ? p.alpha : 0.9;
+                    const g = this.add.graphics();
+                    g.lineStyle(lineWidth, color, alpha);
+                    g.strokeCircle(0, 0, radius);
+                    g.setPosition(CENTER_X + (p.dx || 0), CENTER_Y + (p.dy !== undefined ? p.dy : -170));
+                    if (p.scaleY !== undefined) g.scaleY = p.scaleY;
+                    g.setDepth(-1);
+                    this.monster.halo = [g];
+                    return `Drew halo ring r=${radius} lw=${lineWidth} at (${Math.round(g.x)}, ${Math.round(g.y)}) behind body.`;
+                },
+            },
+        };
     }
 
     connectToBridge() {
@@ -155,6 +179,7 @@ class MonsterScene extends Phaser.Scene {
         if (this.monster.antennas) state.antennas = this.monster.antennas.map(captureImg);
         if (this.monster.kelp_antennas) state.kelp_antennas = this.monster.kelp_antennas.map(captureGraphics);
         if (this.monster.barnacle_spots) state.barnacle_spots = this.monster.barnacle_spots.map(captureGraphics);
+        if (this.monster.halo) state.halo = this.monster.halo.map(captureGraphics);
         return state;
     }
 
