@@ -23,6 +23,10 @@
     {
       "timestamp": "2026-07-23T01:51:59.313Z",
       "lesson": "gallery/gilded-sentinel/011.png shows arms pose A (upward-curved, ball hand) at scaleX 1.1 tinted amber read as heavy bracers with monumental ball hands — a gentle-giant offering posture with far more presence than thin pose B sticks (010.png). Adopted into baseline: arms A scaleX 1.1."
+    },
+    {
+      "timestamp": "2026-07-23T01:53:14.226Z",
+      "lesson": "EXPERIMENT (iter 12, violated: body color treatment). gallery/gilded-sentinel/012.png shows white body x #f5c542 = pale matte gold (#e6b73d) — reads more 'marble statue' and makes amber limbs pop harder, BUT the white base lacks body A's darker orange accent circles, breaking the limb/accent rhyme that coheres the palette (006.png), and the body washes toward the halo's pale gold (same value family). Verdict: viable statue alternate; saturated yellow body stays canonical for warmth + accent rhyme."
     }
   ]
 }
