@@ -15,6 +15,10 @@
     {
       "timestamp": "2026-07-23T01:43:11.976Z",
       "lesson": "CANONICAL BASELINE after iter 5: yellow body A, closed_feminine x2, closed_happy, arms B scaleX 1.2, legs C, add_halo dy=-150 (all else default). Evidence: 002.png (face/limbs), 004.png (halo placement)."
+    },
+    {
+      "timestamp": "2026-07-23T01:44:56.969Z",
+      "lesson": "gallery/gilded-sentinel/006.png shows yellow limbs tinted #f0a830 (effective #f07901, luminance 138, -48 vs body's 186) read as amber greaves/bracers against the bright gold body — creates a jewel-tone hierarchy AND rhymes with body A's built-in darker orange accent circles. Adopted into baseline. Light base + tint behaved predictably (yellow x amber = amber, no mud)."
     }
   ]
 }
