@@ -1,0 +1,101 @@
+{
+  "screenshot": "005.png",
+  "series": "gilded-sentinel",
+  "timestamp": "2026-07-23T01:43:33.892Z",
+  "monster": {
+    "body": {
+      "texture": "body_yellowA",
+      "x": 400,
+      "y": 300,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "tint": null,
+      "flipX": false
+    },
+    "arms": [
+      {
+        "texture": "arm_yellowB",
+        "x": 310,
+        "y": 310,
+        "scaleX": 1.2,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": true
+      },
+      {
+        "texture": "arm_yellowB",
+        "x": 490,
+        "y": 310,
+        "scaleX": 1.2,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "legs": [
+      {
+        "texture": "leg_yellowC",
+        "x": 355,
+        "y": 400,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": true
+      },
+      {
+        "texture": "leg_yellowC",
+        "x": 445,
+        "y": 400,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "eyes": [
+      {
+        "texture": "eye_closed_feminine",
+        "x": 380,
+        "y": 270,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      },
+      {
+        "texture": "eye_closed_feminine",
+        "x": 420,
+        "y": 270,
+        "scaleX": 1,
+        "scaleY": 1,
+        "angle": 0,
+        "tint": null,
+        "flipX": false
+      }
+    ],
+    "mouth": {
+      "texture": "mouth_closed_happy",
+      "x": 400,
+      "y": 330,
+      "scaleX": 1,
+      "scaleY": 1,
+      "angle": 0,
+      "tint": null,
+      "flipX": false
+    },
+    "halo": [
+      {
+        "kind": "graphics",
+        "x": 400,
+        "y": 150,
+        "visible": true
+      }
+    ]
+  }
+}

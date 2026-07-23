@@ -1,28 +1,20 @@
 {
   "gilded-sentinel": [
     {
-      "timestamp": "2026-07-23T01:37:48.548Z",
-      "lesson": "gallery/gilded-sentinel/001.png shows mouth shape G renders as a wide open black oval with visible tongue — reads alarmed, NOT 'small closed rounded' as documented. Pairing it with wide 'human' eyes produces a startled expression that destroys a solemn-guardian brief. For composure, avoid mouthG + human eyes."
+      "timestamp": "2026-07-23T01:43:11.976Z",
+      "lesson": "FACE (canonical): closed_feminine eyes + closed_happy mouth on yellow body A = serene/meditative, the brief's register (002.png). Failures: mouthG + human eyes reads startled — mouthG is an open oval with tongue, not 'small closed' (001.png); angry_red eyes render googly not browed, turning the face deranged against the serene mouth (004.png, iter-4 experiment) — no usable stern open eye exists in the pack; serenity is load-bearing."
     },
     {
-      "timestamp": "2026-07-23T01:37:48.550Z",
-      "lesson": "gallery/gilded-sentinel/001.png shows leg shape A (straight, flat foot) renders long and goofy with oversized feet on a shape-A body, undermining a 'planted sentinel' silhouette; and arm pose E is almost fully hidden behind the shape-A body at default scale — limbs need scale/offset help to read."
+      "timestamp": "2026-07-23T01:43:11.976Z",
+      "lesson": "BODY/LIMBS (canonical): yellow body A + legs C (short crouching = planted silhouette) + arms B at scaleX 1.2 (read cleanly at sides). Failures: legs A are long/goofy with oversized feet; arms E hide almost fully behind body A at default scale (001.png, 002.png)."
     },
     {
-      "timestamp": "2026-07-23T01:38:47.876Z",
-      "lesson": "gallery/gilded-sentinel/002.png shows closed_feminine eyes + closed_happy mouth on yellow body A reads serene/meditative — the right register for a temple-guardian-in-repose brief. Legs shape C (short crouching) give a properly planted silhouette vs goofy legs A. Arms B at scaleX 1.2 read cleanly at the body's sides."
+      "timestamp": "2026-07-23T01:43:11.976Z",
+      "lesson": "CREST (canonical): antennas always read as insect feelers, not ornament — unsalvageable by recoloring (002.png). Experimental add_halo (procedural ring, depth -1) solves it: sacred iconography instantly (003.png). Placement: default dy=-170 floats detached; dy=-150 kisses the head top (003.png vs 004.png)."
     },
     {
-      "timestamp": "2026-07-23T01:38:47.878Z",
-      "lesson": "gallery/gilded-sentinel/002.png shows large yellow antennas read as insect feelers, not an ornamental crest — they curve outward with ball tips like a bug. The crest problem needs a different approach (angle, size, or procedural ornament), not just recoloring."
-    },
-    {
-      "timestamp": "2026-07-23T01:41:27.315Z",
-      "lesson": "gallery/gilded-sentinel/003.png shows experimental add_halo (default dy=-170, r=70) solves the crest problem — reads instantly as sacred-guardian iconography where antennas failed (002.png bug-feelers). But default dy=-170 floats the ring ~25px above the head, visibly detached; lower to dy≈-150 so the ring kisses the head top."
-    },
-    {
-      "timestamp": "2026-07-23T01:42:26.136Z",
-      "lesson": "EXPERIMENT (iter 4, violated: eye style). gallery/gilded-sentinel/004.png shows angry_red eyes render GOOGLY (wide eyes with red rims), not browed/fierce — combined with the serene closed_happy mouth the face reads deranged, not wrathful-noble. Finding: the serene eye is load-bearing for this brief; there is no usable 'stern open eye' in the pack for body A. Also confirms halo dy=-150 correctly kisses the head top."
+      "timestamp": "2026-07-23T01:43:11.976Z",
+      "lesson": "CANONICAL BASELINE after iter 5: yellow body A, closed_feminine x2, closed_happy, arms B scaleX 1.2, legs C, add_halo dy=-150 (all else default). Evidence: 002.png (face/limbs), 004.png (halo placement)."
     }
   ]
 }
