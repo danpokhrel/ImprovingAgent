@@ -19,6 +19,10 @@
     {
       "timestamp": "2026-07-23T01:44:56.969Z",
       "lesson": "gallery/gilded-sentinel/006.png shows yellow limbs tinted #f0a830 (effective #f07901, luminance 138, -48 vs body's 186) read as amber greaves/bracers against the bright gold body — creates a jewel-tone hierarchy AND rhymes with body A's built-in darker orange accent circles. Adopted into baseline. Light base + tint behaved predictably (yellow x amber = amber, no mud)."
+    },
+    {
+      "timestamp": "2026-07-23T01:47:02.285Z",
+      "lesson": "gallery/gilded-sentinel/007.png shows experimental add_chest_gem (teal diamond, default dy=55) gives strong complementary contrast vs gold — reads as an amulet. But default dy=55 lands at the body's lower rim between the accent circles, not the chest; use dy≈30 (just below mouth) and size≈20 for presence."
     }
   ]
 }

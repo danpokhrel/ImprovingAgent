@@ -85,6 +85,34 @@ class MonsterScene extends Phaser.Scene {
                     return `Drew halo ring r=${radius} lw=${lineWidth} at (${Math.round(g.x)}, ${Math.round(g.y)}) behind body.`;
                 },
             },
+            add_chest_gem: {
+                description: 'Draw a procedural filled jewel (circle or diamond) on the chest, ABOVE the body (depth 1). ' +
+                             'Adds a thin darker stroke of the same hue for a faceted-edge read. Replaces any prior gem. ' +
+                             'Requires a body first. Default position (dy=55) sits below the mouth on body A; other body shapes need dy tuning. ' +
+                             'Limitation: flat vector shapes only — no gradient/shine; the "facet" is just the stroke.',
+                params: '{ color?: "#2ec4b6", shape?: "diamond"|"circle", size?: 16, dx?: 0, dy?: 55 }',
+                handler: (p) => {
+                    if (!this.monster.body) return 'Error: no body exists yet. Call create_body first.';
+                    if (this.monster.chest_gem) this.monster.chest_gem.forEach(g => g && g.destroy && g.destroy());
+                    const color = parseInt((p.color || '#2ec4b6').replace('#', ''), 16);
+                    const size = p.size !== undefined ? p.size : 16;
+                    const shape = p.shape || 'diamond';
+                    const g = this.add.graphics();
+                    g.fillStyle(color, 1);
+                    g.lineStyle(3, color, 1);
+                    if (shape === 'circle') {
+                        g.fillCircle(0, 0, size);
+                        g.strokeCircle(0, 0, size);
+                    } else {
+                        g.fillPoints([{ x: 0, y: -size }, { x: size * 0.8, y: 0 }, { x: 0, y: size }, { x: -size * 0.8, y: 0 }], true);
+                        g.strokePoints([{ x: 0, y: -size }, { x: size * 0.8, y: 0 }, { x: 0, y: size }, { x: -size * 0.8, y: 0 }], true);
+                    }
+                    g.setPosition(CENTER_X + (p.dx || 0), CENTER_Y + (p.dy !== undefined ? p.dy : 55));
+                    g.setDepth(1);
+                    this.monster.chest_gem = [g];
+                    return `Drew ${shape} chest gem size=${size} at (${Math.round(g.x)}, ${Math.round(g.y)}).`;
+                },
+            },
         };
     }
 
@@ -180,6 +208,7 @@ class MonsterScene extends Phaser.Scene {
         if (this.monster.kelp_antennas) state.kelp_antennas = this.monster.kelp_antennas.map(captureGraphics);
         if (this.monster.barnacle_spots) state.barnacle_spots = this.monster.barnacle_spots.map(captureGraphics);
         if (this.monster.halo) state.halo = this.monster.halo.map(captureGraphics);
+        if (this.monster.chest_gem) state.chest_gem = this.monster.chest_gem.map(captureGraphics);
         return state;
     }
 
