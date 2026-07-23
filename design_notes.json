@@ -27,6 +27,10 @@
     {
       "timestamp": "2026-07-23T01:53:14.226Z",
       "lesson": "EXPERIMENT (iter 12, violated: body color treatment). gallery/gilded-sentinel/012.png shows white body x #f5c542 = pale matte gold (#e6b73d) — reads more 'marble statue' and makes amber limbs pop harder, BUT the white base lacks body A's darker orange accent circles, breaking the limb/accent rhyme that coheres the palette (006.png), and the body washes toward the halo's pale gold (same value family). Verdict: viable statue alternate; saturated yellow body stays canonical for warmth + accent rhyme."
+    },
+    {
+      "timestamp": "2026-07-23T01:54:33.672Z",
+      "lesson": "gallery/gilded-sentinel/013.png shows halo r=78 lineWidth=12 (vs 70/8 in 011.png) gives the ring monumental presence that balances the heavy pose-A arms; at dy=-150 the thicker ring's bottom edge rests on the crown and reads intentional. Adopted: halo dy=-150 r=78 lw=12."
     }
   ]
 }
