@@ -285,6 +285,43 @@ server.registerTool(
 );
 
 server.registerTool(
+    'add_halo',
+    {
+        description:
+            'Draw a procedural halo ring (Phaser Graphics stroke circle) floating above the ' +
+            'head, rendered BEHIND the body (depth -1). A body must exist first. Replaces ' +
+            'any prior halo. Placement is relative to canvas center, not body bounds: on ' +
+            'body shape A, dy=-150 rests the ring on the crown; the default dy=-170 floats ' +
+            'visibly detached. Taller bodies (e.g. shape C) need dy around -175. ' +
+            'Ring only — no filled disc; ellipse can be faked via scaleY.',
+        inputSchema: z.object({
+            color: z.string().regex(/^#?[0-9a-fA-F]{6}$/).optional()
+                .describe('Hex color of the ring, e.g. "#ffd54a". Default pale gold #ffd54a.'),
+            radius: z.number().min(10).max(300).optional()
+                .describe('Ring radius in pixels. Default 70; 78 with lineWidth 12 gives a monumental ring on body A.'),
+            lineWidth: z.number().min(1).max(50).optional()
+                .describe('Ring stroke width in pixels. Default 8.'),
+            alpha: z.number().min(0).max(1).optional()
+                .describe('Ring opacity 0-1. Default 0.9.'),
+            dx: z.number().optional()
+                .describe('Horizontal pixel nudge from canvas center. Default 0.'),
+            dy: z.number().optional()
+                .describe('Vertical offset from canvas center. Default -170 (floats); -150 kisses the crown of body A.'),
+            scaleY: z.number().optional()
+                .describe('Vertical squash/stretch of the ring (ellipse fake). Default 1.'),
+        }),
+    },
+    async (params) => {
+        try {
+            const reply = await sendToGame('add_halo', params);
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
     'get_monster_state',
     {
         description: 'Return the current monster state as a JSON object of texture keys and transforms for each part.',

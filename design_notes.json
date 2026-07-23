@@ -1,40 +1,28 @@
 {
   "gilded-sentinel": [
     {
-      "timestamp": "2026-07-23T01:49:56.201Z",
-      "lesson": "FACE (canonical): closed_feminine eyes + closed_happy mouth on yellow body A = serene/meditative, the brief's register (002.png). Failures: mouthG + human eyes reads startled — mouthG is an open oval with tongue, not 'small closed' (001.png); angry_red eyes render googly not browed, turning the face deranged against the serene mouth (004.png, iter-4 experiment) — no usable stern open eye exists in the pack; serenity is load-bearing."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "CANONICAL (final, iter 15 — gallery/gilded-sentinel/015.png): yellow body A; closed_feminine eyes x2; closed_happy mouth dy=-12; arms pose A scaleX 1.1 tint #f0a830; legs C tint #f0a830; add_halo dy=-150 r=78 lineWidth=12; add_chest_gem teal #2ec4b6 diamond dy=48 size=18. Brief: solemn gold temple guardian — serene face, monumental amber limbs, halo ring resting on crown, teal amulet as the single cool focal note."
     },
     {
-      "timestamp": "2026-07-23T01:49:56.201Z",
-      "lesson": "BODY/LIMBS (canonical): yellow body A + legs C (short crouching = planted silhouette) + arms B at scaleX 1.2, both tinted #f0a830 -> effective #f07901 (luminance -48 vs body) reads as amber greaves/bracers and rhymes with body A's built-in orange accent circles (006.png). Failures: legs A long/goofy, arms E hidden behind body A at default scale (001.png, 002.png). Light base + tint is predictable (yellow x amber = amber, no mud)."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "FACE: closed_feminine + closed_happy = serene/meditative, the brief's register (002.png); serenity is LOAD-BEARING. Failures: mouthG is an open oval with tongue (not 'small closed') and with human eyes reads startled (001.png); angry_red eyes render googly not browed -> deranged against the serene mouth (004.png, iter-4 experiment) — no usable stern open eye exists in the pack."
     },
     {
-      "timestamp": "2026-07-23T01:49:56.201Z",
-      "lesson": "CREST (canonical): antennas always read as insect feelers — unsalvageable by recoloring (002.png). Experimental add_halo (procedural ring, depth -1) solves it: sacred iconography instantly (003.png). Placement: default dy=-170 floats detached; dy=-150 kisses the head top of body A (003.png vs 004.png)."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "PALETTE/TINT: limbs yellow x #f0a830 = amber #f07901 (luminance -48 vs body) reads as greaves/bracers and rhymes with body A's built-in orange accent circles (006.png); light bases tint predictably. Red gem #c0392b disappears in the warm palette (014.png) — the jewel must be the composition's only COOL note, hence teal (013.png). Iter-12 experiment: white body x #f5c542 = pale marble-gold statue look but loses the accent circles (breaks the rhyme) and washes toward the halo (012.png) — saturated yellow stays canonical."
     },
     {
-      "timestamp": "2026-07-23T01:49:56.201Z",
-      "lesson": "GEM: add_chest_gem teal diamond reads as an amulet, strong complementary contrast vs gold (007.png). Geometry on body A: mouth center ≈ CENTER_Y+30, so gem dy=30 splits the mouth (009.png); default dy=55 lands at the lower rim between accent circles (007.png); free chest band is only ~30px. Fix: mouth dy=-12 + gem dy=45-50 size≈16-20 (or size≤12 at dy=55)."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "GEOMETRY on body A: halo default dy=-170 floats detached; dy=-150 rests ring on crown (003/004.png), and r=78 lw=12 balances monumental arms (013.png). Mouth center ≈ CENTER_Y+30; chest band below it is only ~30px, so pair mouth dy=-12 with gem dy=45-50 size 16-20 (009.png shows dy=30 splits the mouth; 007.png shows default dy=55 sits at the lower rim). Arms E hide behind body A; legs A are goofy — legs C are the planted silhouette (001/002.png). Arms A scaleX 1.1 > arms B for presence (010 vs 011.png). Antennas always read as bug feelers — never ornament (002.png)."
     },
     {
-      "timestamp": "2026-07-23T01:49:56.201Z",
-      "lesson": "BASELINE (iter 10): yellow body A, closed_feminine x2, closed_happy (mouth dy=-12 when gem present), arms B scaleX 1.2 tint #f0a830, legs C tint #f0a830, add_halo dy=-150, add_chest_gem teal dy=45-50. Evidence: 002/004/006. Iter-8 experiment: body C (tall oval) breaks all A-tuned placements but reads as a robed-statue alternate silhouette — retune halo dy≈-175, gem dy≈65+ if ever adopted (008.png)."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "ALTERNATES FILED: body C (tall oval) = robed-statue silhouette but breaks all A-tuned placements — retune halo dy≈-175, gem dy≈65+ (008.png, iter-8 experiment). White-body pale-gold statue variant (012.png). Both viable spinoffs, neither canonical."
     },
     {
-      "timestamp": "2026-07-23T01:51:59.313Z",
-      "lesson": "gallery/gilded-sentinel/011.png shows arms pose A (upward-curved, ball hand) at scaleX 1.1 tinted amber read as heavy bracers with monumental ball hands — a gentle-giant offering posture with far more presence than thin pose B sticks (010.png). Adopted into baseline: arms A scaleX 1.1."
-    },
-    {
-      "timestamp": "2026-07-23T01:53:14.226Z",
-      "lesson": "EXPERIMENT (iter 12, violated: body color treatment). gallery/gilded-sentinel/012.png shows white body x #f5c542 = pale matte gold (#e6b73d) — reads more 'marble statue' and makes amber limbs pop harder, BUT the white base lacks body A's darker orange accent circles, breaking the limb/accent rhyme that coheres the palette (006.png), and the body washes toward the halo's pale gold (same value family). Verdict: viable statue alternate; saturated yellow body stays canonical for warmth + accent rhyme."
-    },
-    {
-      "timestamp": "2026-07-23T01:54:33.672Z",
-      "lesson": "gallery/gilded-sentinel/013.png shows halo r=78 lineWidth=12 (vs 70/8 in 011.png) gives the ring monumental presence that balances the heavy pose-A arms; at dy=-150 the thicker ring's bottom edge rests on the crown and reads intentional. Adopted: halo dy=-150 r=78 lw=12."
-    },
-    {
-      "timestamp": "2026-07-23T01:55:33.190Z",
-      "lesson": "gallery/gilded-sentinel/014.png shows a #c0392b red gem nearly disappears against the gold/amber palette — hue-adjacent to limbs (#f07901) and accent circles. Teal #2ec4b6 (013.png) is the composition's only cool note and pops as the focal point. Gem stays teal; in an all-warm palette the jewel must be cool."
+      "timestamp": "2026-07-23T01:59:22.123Z",
+      "lesson": "TOOLING: add_halo (created iter 3) PROMOTED to first-class MCP tool with Zod schema at iter 15 — dispatches through the scene.js registry default case; requires Crush restart to load index.js. add_chest_gem (created iter 7) remains experimental in the registry — stable, next promotion candidate."
     }
   ]
 }
